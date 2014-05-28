@@ -9,4 +9,4 @@ Additional Header Content
 
 |     | Class | Description |
 | --- | ----- | ----------- |
-| ![Public class](./icons/pubclass.gif?raw=true) | [StoreNumber](./T_TestNamespace_StoredNumber) | Tests whether sandcastle can handle all c# tags as defined at http://msdn2.microsoft.com/en-us/library/5ast78ax.aspx. Comments of method "Increment (int step)" include almost all tags. Method "Swap" is used to test generics tags, such as "typeparam". |
+| ![Public class](icons/pubclass.gif?raw=true) | [StoreNumber](./T_TestNamespace_StoredNumber) | Tests whether sandcastle can handle all c# tags as defined at http://msdn2.microsoft.com/en-us/library/5ast78ax.aspx. Comments of method "Increment (int step)" include almost all tags. Method "Swap" is used to test generics tags, such as "typeparam". |
