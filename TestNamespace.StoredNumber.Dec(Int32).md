@@ -1,1 +1,23 @@
---
+dec by a specified step
+
+**Namespace:** [TestNamespace](TestNamespace)<br/>
+**Assembly:** test (in test.dll) Version: 0.0.0.0
+
+C#
+``` C#
+public void Dec(
+	int step
+)
+```
+
+VB
+``` VB
+Public Sub Dec ( 
+	step As Integer
+)
+```
+
+####Parameters
+
+- *step*
+ - Type: System.Int32
