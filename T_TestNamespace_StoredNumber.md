@@ -1,47 +1,50 @@
-StoredNumber Class
+## StoredNumber Class
+Additional Header Content
 
+*<font color="red">This is preliminary documentation and is subject to change.</font>*
 
+Tests whether sandcastle can handle all c# tags as defined at http://msdn2.microsoft.com/en-us/library/5ast78ax.aspx. Comments of method "Increment (int step)" include almost all tags. Method "Swap" is used to test generics tags, such as "typeparam". 
 
-<div class="VS2013_outerDiv"
+#### Thread Safety
+Any public **static** (**Shared** in Visual Basic) members of this type are thread safe. Any instance members are not guaranteed to be thread safe.
 
-><div class="VS2013_outerContent"><table class="TitleTable"><tr><td class="VS2013_tdTitleColumn">StoredNumber Class</td><td class="VS2013_tdRunningTitleColumn">A Sandcastle Documented Class Library</td></tr></table><div id="mainSection"><div id="mainBody"><span class="introStyle">Additional Header Content</span><p style="color: #dc143c; font-size: 8.5pt; font-weight: bold;">[This is preliminary documentation and is subject to change.]</p>
-<div class="summary"> 
-            Tests whether sandcastle can handle all c# tags as defined at http://msdn2.microsoft.com/en-us/library/5ast78ax.aspx.
-            Comments of method "Increment (int step)" include almost all tags.
-            Method "Swap" is used to test generics tags, such as "typeparam".
-            <div class="VS2013_CollapsibleAreaRegion"><span class="VS2013_RegionTitle" onclick="ExpandCollapse('ID0RB')" onkeypress="ExpandCollapse_CheckKey('ID0RB', event)" tabindex="0"><img id="ID0RBToggle" class="CollapseToggle" src="../icons/Expanded.png" />Thread Safety</span></div><div id="ID0RBSection" class="VS2013_CollapsibleSection">Any public <span class="keyword">static</span> (<span class="keyword">Shared</span> in Visual Basic)  members of this type are thread safe. Any instance members are not guaranteed to be thread safe.</div></div><div class="VS2013_CollapsibleAreaRegion"><span class="VS2013_RegionTitle" onclick="ExpandCollapse('ID1RB')" onkeypress="ExpandCollapse_CheckKey('ID1RB', event)" tabindex="0"><img id="ID1RBToggle" class="CollapseToggle" src="../icons/Expanded.png" />Inheritance Hierarchy</span></div><div id="ID1RBSection" class="VS2013_CollapsibleSection"><a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System<span id="ID0EBEAOAAABAA"> </span><script type="text/javascript">
-					addToLanSpecTextIdSet("ID0EBEAOAAABAA?vb=.|cpp=::|cs=.|fs=.|nu=.");
-				</script>Object</a><br />  <span class="selflink">TestNamespace<span id="ID0EBBAOAAABAA"> </span><script type="text/javascript">
-					addToLanSpecTextIdSet("ID0EBBAOAAABAA?vb=.|cpp=::|cs=.|fs=.|nu=.");
-				</script>StoredNumber</span><br /></div><p></p><strong>Namespace:</strong> <a href="N_TestNamespace.htm">TestNamespace</a><br /><strong>Assembly:</strong> test (in test.dll) Version: 0.0.0.0<div class="VS2013_CollapsibleAreaRegion"><span class="VS2013_RegionTitle" onclick="ExpandCollapse('ID2RB')" onkeypress="ExpandCollapse_CheckKey('ID2RB', event)" tabindex="0"><img id="ID2RBToggle" class="CollapseToggle" src="../icons/Expanded.png" />Syntax</span></div><div id="ID2RBSection" class="VS2013_CollapsibleSection"><div id="snippetGroup_Syntax" class="code"><div id="ID0EBAAGAAABAA" class="codeSnippetContainer"><div class="codeSnippetContainerTabs" id="ID0EBAAGAAABAA_tabs"><div id="ID0EBAAGAAABAA_tab1" class="codeSnippetContainerTabActive" EnableCopyCode="true"><a href="#" onclick="javascript:ChangeTab('ID0EBAAGAAABAA','C#','1','4');return false;">C#</a></div><div id="ID0EBAAGAAABAA_tab2" class="codeSnippetContainerTab" EnableCopyCode="true"><a href="#" onclick="javascript:ChangeTab('ID0EBAAGAAABAA','Visual Basic','2','4');return false;">VB</a></div><div id="ID0EBAAGAAABAA_tab3" class="codeSnippetContainerTabPhantom" EnableCopyCode="true" disabled="true"><a>C++</a></div><div id="ID0EBAAGAAABAA_tab4" class="codeSnippetContainerTabPhantom" EnableCopyCode="true" disabled="true"><a>F#</a></div></div><div id="ID0EBAAGAAABAA_codecollection" class="codeSnippetContainerCodeContainer"><div class="codeSnippetToolBar"><div class="codeSnippetToolBarText"><a id="ID0EBAAGAAABAA_copycode" href="#" onclick="javascript:CopyToClipboard('ID0EBAAGAAABAA','4')" title="Copy to Clipboard">Copy to Clipboard</a><a id="ID0EBAAGAAABAA_PrintText" class="OH_PrintText" href="#" onclick="javascript:Print('ID0EBAAGAAABAA','4')" title="Print">Print</a></div></div><div id="ID0EBAAGAAABAA_code_Div1" class="codeSnippetContainerCode" style="display: block"><pre>[<span class="identifier">SerializableAttribute</span>]
-<span class="keyword">public</span> <span class="keyword">class</span> <span class="identifier">StoredNumber</span></pre></div><div id="ID0EBAAGAAABAA_code_Plain_Div1" class="codeSnippetContainerCode" style="display: none"><pre>[SerializableAttribute]
-public class StoredNumber</pre></div><div id="ID0EBAAGAAABAA_code_Div2" class="codeSnippetContainerCode" style="display: none"><pre>&lt;<span class="identifier">SerializableAttribute</span>&gt;
-<span class="keyword">Public</span> <span class="keyword">Class</span> <span class="identifier">StoredNumber</span></pre></div><div id="ID0EBAAGAAABAA_code_Plain_Div2" class="codeSnippetContainerCode" style="display: none"><pre>&lt;SerializableAttribute&gt;
-Public Class StoredNumber</pre></div><div id="ID0EBAAGAAABAA_code_Div3" class="codeSnippetContainerCode" style="display: none"><pre /></div><div id="ID0EBAAGAAABAA_code_Plain_Div3" class="codeSnippetContainerCode" style="display: none"><pre /></div><div id="ID0EBAAGAAABAA_code_Div4" class="codeSnippetContainerCode" style="display: none"><pre /></div><div id="ID0EBAAGAAABAA_code_Plain_Div4" class="codeSnippetContainerCode" style="display: none"><pre /></div></div></div><script>addSpecificTextLanguageTagSet('ID0EBAAGAAABAA');</script></div></div><p>The <span class="selflink">StoredNumber</span> type exposes the following members.</p><div class="VS2013_CollapsibleAreaRegion"><span class="VS2013_RegionTitle" onclick="ExpandCollapse('ID3RB')" onkeypress="ExpandCollapse_CheckKey('ID3RB', event)" tabindex="0"><img id="ID3RBToggle" class="CollapseToggle" src="../icons/Expanded.png" />Constructors</span></div><div id="ID3RBSection" class="VS2013_CollapsibleSection"><table id="memberList" class="members"><tr><th class="ps_iconColumn">
-								 
-							</th><th class="ps_nameColumn">Name</th><th class="ps_descriptionColumn">Description</th></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_TestNamespace_StoredNumber__ctor.htm">StoredNumber</a></td><td><div class="summary">Initializes the stored number class with a starting value.</div></td></tr></table><a href="#mainBody">Top</a></div><div class="VS2013_CollapsibleAreaRegion"><span class="VS2013_RegionTitle" onclick="ExpandCollapse('ID4RB')" onkeypress="ExpandCollapse_CheckKey('ID4RB', event)" tabindex="0"><img id="ID4RBToggle" class="CollapseToggle" src="../icons/Expanded.png" />Methods</span></div><div id="ID4RBSection" class="VS2013_CollapsibleSection"><table id="memberList" class="members"><tr><th class="ps_iconColumn">
-								 
-							</th><th class="ps_nameColumn">Name</th><th class="ps_descriptionColumn">Description</th></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_TestNamespace_StoredNumber_Dec.htm">Dec<span id="ID0EAABLBADAAABAA"> </span><script type="text/javascript">
-					addToLanSpecTextIdSet("ID0EAABLBADAAABAA?vb=|cpp=()|cs=()|fs=()|nu=()");
-				</script></a></td><td></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_TestNamespace_StoredNumber_Dec_1.htm">Dec(Int32)</a></td><td><div class="summary">
-            dec by a specified step
-            </div></td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals</a></td><td><div class="summary">Determines whether the specified <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a> is equal to the current <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.</div> (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr data="protected;inherited;notNetfw;"><td><img src="../icons/protmethod.gif" alt="Protected method" title="Protected method" /></td><td><a href="http://msdn2.microsoft.com/en-us/library/4k87zsw7" target="_blank">Finalize</a></td><td><div class="summary">Allows an object to try to free resources and perform other cleanup operations before it is reclaimed by garbage collection.</div> (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="http://msdn2.microsoft.com/en-us/library/zdee4b3y" target="_blank">GetHashCode</a></td><td><div class="summary">Serves as a hash function for a particular type. </div> (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="http://msdn2.microsoft.com/en-us/library/dfwy45w9" target="_blank">GetType</a></td><td><div class="summary">Gets the <a href="http://msdn2.microsoft.com/en-us/library/42892f65" target="_blank">Type</a> of the current instance.</div> (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_TestNamespace_StoredNumber_Increment.htm">Increment<span id="ID0EAABFBADAAABAA"> </span><script type="text/javascript">
-					addToLanSpecTextIdSet("ID0EAABFBADAAABAA?vb=|cpp=()|cs=()|fs=()|nu=()");
-				</script></a></td><td><div class="summary"><span class="code">Increment</span> method incriments the stored number by one. 
-             <div class="alert"><table><tr><th><img src="../icons/alert_caution.gif" alt="Caution note" /> <strong>Caution</strong></th></tr><tr><td>
-             note description here
-            </td></tr></table></div><div class="preliminary">This API is preliminary and subject to change.</div></div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_TestNamespace_StoredNumber_Increment_1.htm">Increment(Int32)</a></td><td><div class="summary"><span class="code">Increment</span> method incriments the stored number by a specified <span class="parameter">step</span>. 
-             <ol><li>Item 1.</li><li>Item 2.</li></ol><p>see <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a></p><p>seealso </p></div></td></tr><tr data="protected;inherited;notNetfw;"><td><img src="../icons/protmethod.gif" alt="Protected method" title="Protected method" /></td><td><a href="http://msdn2.microsoft.com/en-us/library/57ctke0a" target="_blank">MemberwiseClone</a></td><td><div class="summary">Creates a shallow copy of the current <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.</div> (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_TestNamespace_StoredNumber_PreliminaryTest.htm">PreliminaryTest</a></td><td></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_TestNamespace_StoredNumber_Swap__1.htm">Swap<span id="ID0ECABBBADAAABAA"> </span><script type="text/javascript">
-					addToLanSpecTextIdSet("ID0ECABBBADAAABAA?vb=(Of |cpp=&lt;|cs=&lt;|fs=&lt;'|nu=(");
-				</script>T<span id="ID0EAABBBADAAABAA"> </span><script type="text/javascript">
-					addToLanSpecTextIdSet("ID0EAABBBADAAABAA?vb=)|cpp=&gt;|cs=&gt;|fs=&gt;|nu=)");
-				</script></a></td><td><div class="summary">
-            Swap data of type <span class="typeparameter">T</span></div></td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="http://msdn2.microsoft.com/en-us/library/7bxwbwt2" target="_blank">ToString</a></td><td><div class="summary">Returns a string that represents the current object.</div> (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr></table><a href="#mainBody">Top</a></div><div class="VS2013_CollapsibleAreaRegion"><span class="VS2013_RegionTitle" onclick="ExpandCollapse('ID5RB')" onkeypress="ExpandCollapse_CheckKey('ID5RB', event)" tabindex="0"><img id="ID5RBToggle" class="CollapseToggle" src="../icons/Expanded.png" />Properties</span></div><div id="ID5RBSection" class="VS2013_CollapsibleSection"><table id="memberList" class="members"><tr><th class="ps_iconColumn">
-								 
-							</th><th class="ps_nameColumn">Name</th><th class="ps_descriptionColumn">Description</th></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_TestNamespace_StoredNumber_MyProp.htm">MyProp</a></td><td><div class="summary">
-            see <span class="keyword"><span id="ID0EABAABBACAAABAA"> </span><script type="text/javascript">
-					addToLanSpecTextIdSet("ID0EABAABBACAAABAA?vb=Nothing|cpp=nullptr|cs=null|fs=null|nu=null");
-				</script></span> as reference
-            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_TestNamespace_StoredNumber_Value.htm">Value</a></td><td><div class="summary">Gets the stored number.</div></td></tr></table><a href="#mainBody">Top</a></div><a name="seeAlsoSection"></a><div class="VS2013_CollapsibleAreaRegion"><span class="VS2013_RegionTitle" onclick="ExpandCollapse('ID6RB')" onkeypress="ExpandCollapse_CheckKey('ID6RB', event)" tabindex="0"><img id="ID6RBToggle" class="CollapseToggle" src="../icons/Expanded.png" />See Also</span></div><div id="ID6RBSection" class="VS2013_CollapsibleSection"><h4 class="subHeading">Reference</h4><div class="seeAlsoStyle"><a href="N_TestNamespace.htm">TestNamespace Namespace</a></div></div></div></div></div></div><div id="VS2013_footer" class="VS2013_footer">Additional Footer Content<p><a href="http://Copyright/Notice/Url" target="_blank">Copyright Notice Text</a></p><div class="VS2013_feedbacklink">Send comments on this topic to
-        <a id="HT_MailLink" href="mailto:Feedback%40email.address?Subject=A Sandcastle Documented Class Library">Feedback Email Link Text</a></div>
-		</div>
+#### Inheritance Hierarchy
+- [System.Object](http://msdn2.microsoft.com/en-us/library/e5kfa45b)
+  - **TestNamespace.StoredNumber**
+
+#### Syntax
+
+```
+   [SerializableAttribute]
+   public class StoredNumber
+```
+
+The **StoredNumber** type exposes the following members.			
+
+#### Constructors
+|  | Name | Description |
+|---|---|---|
+| ![Public method](../icons/pubmethod.gif?raw=true) | [StoreNumber](./T_TestNamespace_StoredNumber__ctor) | Initializes the stored number class with a starting value. |
+
+#### Methods
+|  | Name | Description |
+|---|---|---|
+| ![Public method](../icons/pubmethod.gif?raw=true) | [Dec()](./T_TestNamespace_StoredNumber_Dec) |  |
+| ![Public method](../icons/pubmethod.gif?raw=true) | [Dec(Int32)](./T_TestNamespace_StoredNumber_Dec_1) | dec by a specified step |
+| ![Public method](../icons/pubmethod.gif?raw=true) | [Equals](http://msdn2.microsoft.com/en-us/library/bsc2ak47) | Determines whether the specified [Object](http://msdn2.microsoft.com/en-us/library/e5kfa45b) is equal to the current [Object](http://msdn2.microsoft.com/en-us/library/e5kfa45b).<br/>(Inherited from [Object](http://msdn2.microsoft.com/en-us/library/e5kfa45b).) |
+| ![Protected method](../icons/protmethod.gif?raw=true) | [Finalize](http://msdn2.microsoft.com/en-us/library/4k87zsw7) | Allows an object to try to free resources and perform other cleanup operations before it is reclaimed by garbage collection.<br/>(Inherited from [Object](http://msdn2.microsoft.com/en-us/library/e5kfa45b).) |
+| ![Public method](../icons/pubmethod.gif?raw=true) | [Increment](./T_TestNameSpace_StoredNumber_Increment) | Increment method `incriments` the stored number by one. <br/>**Caution**<br/>note description here<br/>This API is preliminary and subject to change. |
+
+#### Properties
+|  | Name | Description |
+|---|---|---|
+| ![Public property](../icons/pubproperty.gif?raw=true) | [MyProp](./T_TestNamespace_StoredNumber_MyProp) | see **null** as reference  |
+| ![Public property](../icons/pubproperty.gif?raw=true) | [Value](./T_TestNamespace_StoredNumber_Value) | Gets the stored number. |
+
+#### See Also
+**Reference**<br/>
+[TestNamespace Namespace](Home)
+
+> Additional Footer Content<br/>
+> [Copyright Notice Text](http://github.com)<br/>
+> Send comments on this topic to [Feedback Email Link Text](mailto:email@feedback.domain)
