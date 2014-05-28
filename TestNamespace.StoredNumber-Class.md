@@ -38,6 +38,7 @@ The **StoredNumber** type exposes the following members.
 | ![Public method](pubmethod.gif) | [Equals](http://msdn2.microsoft.com/en-us/library/bsc2ak47) | Determines whether the specified [Object](http://msdn2.microsoft.com/en-us/library/e5kfa45b) is equal to the current [Object](http://msdn2.microsoft.com/en-us/library/e5kfa45b).<br/>(Inherited from [Object](http://msdn2.microsoft.com/en-us/library/e5kfa45b).) |
 | ![Protected method](protmethod.gif) | [Finalize](http://msdn2.microsoft.com/en-us/library/4k87zsw7) | Allows an object to try to free resources and perform other cleanup operations before it is reclaimed by garbage collection.<br/>(Inherited from [Object](http://msdn2.microsoft.com/en-us/library/e5kfa45b).) |
 | ![Public method](pubmethod.gif) | [Increment](./TestNameSpace.StoredNumber.Increment) | Increment method `incriments` the stored number by one. <br/>**Caution**<br/>note description here<br/>This API is preliminary and subject to change. |
+| ![Public method](pubmethod.gif) | [Increment](./TestNameSpace.StoredNumber.Increment(Int32)) | `Increment` method incriments the stored number by a specified step. |
 
 #### Properties
 |  | Name | Description |
