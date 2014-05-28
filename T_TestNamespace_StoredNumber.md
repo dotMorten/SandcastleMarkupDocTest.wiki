@@ -29,7 +29,7 @@ The **StoredNumber** type exposes the following members.
 #### Constructors
 |  | Name | Description |
 |---|---|---|
-| ![Public method](../icons/pubmethod.gif?raw=true) | [StoreNumber](./T_TestNamespace_StoredNumber__ctor) | Initializes the stored number class with a starting value. |
+| ![Public method](pubmethod.gif?raw=true) | [StoreNumber](./T_TestNamespace_StoredNumber__ctor) | Initializes the stored number class with a starting value. |
 
 #### Methods
 |  | Name | Description |
