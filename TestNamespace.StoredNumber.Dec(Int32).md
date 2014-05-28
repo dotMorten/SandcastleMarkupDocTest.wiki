@@ -20,4 +20,4 @@ Public Sub Dec (
 ####Parameters
 
 - *step*
- - Type: System.Int32
+ - Type: [System.Int32](http://msdn2.microsoft.com/en-us/library/td2s409d)
