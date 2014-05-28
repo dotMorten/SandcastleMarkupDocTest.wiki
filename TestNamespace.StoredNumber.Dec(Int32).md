@@ -21,3 +21,8 @@ Public Sub Dec (
 
 - *step*
  - Type: [System.Int32](http://msdn2.microsoft.com/en-us/library/td2s409d)
+
+####See Also
+- [StoredNumber Class](TestNamespace.StoredNumber Class)
+- [Dec Overload](TestNamespace.StoredNumber.Dec)
+- [TestNamespace Namespace](TestNamespace)
