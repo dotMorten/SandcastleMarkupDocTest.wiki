@@ -1,3 +1,2 @@
-
-- [TestNamespace](Home)
- - [StoredNumber Class](./T_TestNamespace_StoredNumber)
+- [TestNamespace](TestNamespace)
+ - [StoredNumber Class](./TestNamespace.StoredNumber Class)
