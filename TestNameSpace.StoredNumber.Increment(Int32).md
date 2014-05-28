@@ -27,7 +27,6 @@ Public Sub Increment(
 )
 ```
 
-
 **Parameters**<br/>
 - *step*
  - Type: [System.Int32](http://msdn2.microsoft.com/en-us/library/td2s409d)<br/>specified step
