@@ -2,7 +2,7 @@
 
 Additional Header Content
 
-*<font color="red">This is preliminary documentation and is subject to change.</font>*
+> *This is preliminary documentation and is subject to change.*
 
 
 ### Classes
