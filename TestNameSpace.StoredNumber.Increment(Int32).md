@@ -1,3 +1,5 @@
+Additional Header Content
+
 > *This is preliminary documentation and is subject to change.*
 
 `Increment` method incriments the stored number by a specified *step*.
