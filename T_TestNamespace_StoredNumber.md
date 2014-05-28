@@ -13,10 +13,15 @@ Any public **static** (**Shared** in Visual Basic) members of this type are thre
   - **TestNamespace.StoredNumber**
 
 #### Syntax
-
+C#
 ```C#
    [SerializableAttribute]
    public class StoredNumber
+```
+VB
+```VB
+   <SerializableAttribute>
+   Public Class StoredNumber
 ```
 
 The **StoredNumber** type exposes the following members.			
