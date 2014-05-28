@@ -14,7 +14,7 @@ Any public **static** (**Shared** in Visual Basic) members of this type are thre
 
 #### Syntax
 
-```
+```C#
    [SerializableAttribute]
    public class StoredNumber
 ```
