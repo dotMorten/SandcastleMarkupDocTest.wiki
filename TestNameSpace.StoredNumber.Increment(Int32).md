@@ -11,7 +11,7 @@ seealso
 **Namespace:** [TestNamespace](TestNamespace)<br/>
 **Assembly:** test (in test.dll) Version: 0.0.0.0
 
-###Syntax
+####Syntax
 
 C#
 ``` C#
@@ -40,16 +40,16 @@ The Name property gets/sets the _name data member.
 Type: <br/>
 Returns nothing
 
-###Exceptions
+####Exceptions
 
 | Exception | Condition |
 |---|---|
 | [Exception](http://msdn2.microsoft.com/en-us/library/c18k6c59) | Thrown when... |
 
-###Remarks
+####Remarks
 You may have some additional information about this class.
 
-###Examples
+####Examples
 This sample shows how to call the GetZero method. 
 ``` C#
 class TestClass 
@@ -61,7 +61,7 @@ class TestClass
 }
 ```
 
-###.NET Framwork Security
+####.NET Framwork Security
 | Permission | Description |
 |---|---|
 | [System.Security.PermissionSet](http://msdn2.microsoft.com/en-us/library/9369377y) | Everyone can access this method. |
